@@ -4,7 +4,7 @@
   "name": "CPU-X",
   "description": "Inspect processor, motherboard, memory and system information.",
   "version": "5.4.0",
-  "image": "ghcr.io/containerpak/cpu-x@sha256:25cfe60f50b21dc723a493db342e83e0b254391466dc2379899b4d5d971f7f5d",
+  "image": "ghcr.io/containerpak/cpu-x@sha256:3bf7e8d68b1b2a4efb8433e91c3a4c4ac2c9e0294c271080a42902e86f831a39",
   "binaries": [
     "/usr/bin/cpu-x"
   ],
